@@ -61,7 +61,7 @@ Finalmente, para configurar el SmartPhone basta con entrar en "Config" Interface
 
 #  Modelo y Protocolos
 
-
+#  Desafios Encontrados
 
 Nos gustaría mencionar que aprender a manejar con eficacia y de manera correcta el programa Packet Tracer representó una gran parte de las dificultades presentadas en este laboratorio, ya que al ser nuevos frente a este software, aprender a buscar y realizar los diferentes tipos de conexión, ubicar los dispositivos como los servidores, los aparatos intermediarios y los dispositivos como las computadoras y demás, fue una tarea que nos consumió bastante tiempo mientras nos familiarizábamos con el programa, sin embargo el curso de Packet Tracer[1] fue clave en enteneder los conceptos basicos del programa. Sumado a esto, una vez entendido el funcionamiento de Packet Tracer y pasar al reto, fue, valga la redundancia, bastante retador ya que nos costó plantear un orden, cantidad de ítems necesarios dentro del software, etc. Además de que tuvimos que apoyarnos en material audiovisual para poder seguir adelante con el laboratorio. Sin estas investigaciones extras, no hubieramos tenido la capacidad de seleccionar el router y el internet adecuados, así como configurarlos ya que en el programa hay distintas opciones de nubes y es dificl diferenciar el funcionamiento de cada una. Además no hubieramos sabido como poder conectar los smartphones a la red ya que la coneccion a la red de este dispositivo no esta explicada en el curso de Packet Tracer [1]. Por otro lado, al momento de realizar la conexion de las laptops aparecía varias veces la misma red "HomeNetwork" (visible en la Imagen 3), lo cual nos hizo estancarnos en preguntarnos la causa de este error.
 
