@@ -36,6 +36,8 @@ image::https://github.com/mnuP/WikiLAB-1/blob/main/kabb2.png[Image2]
 
 Imagen 2 - Topologia en Estrella.
 
+***
+
 Nos gustaría mencionar que aprender a manejar con eficacia y de manera correcta el programa Packet Tracer representó una gran parte de las dificultades presentadas en este laboratorio, ya que al ser nuevos frente a este software, aprender a buscar y realizar los diferentes tipos de conexión, ubicar los dispositivos como los servidores, los aparatos intermediarios y los dispositivos como las computadoras y demás, fue una tarea que nos consumió bastante tiempo mientras nos familiarizábamos con el programa. Sumado a esto, una vez entendido el funcionamiento de Packet Tracer y pasar al reto, fue, valga la redundancia, bastante retador ya que nos costó plantear un orden, cantidad de ítems necesarios dentro del software, etc. Además de que tuvimos que apoyarnos en material audiovisual para poder seguir adelante con el laboratorio. Sin estas investigaciones extras, no hubieramos tenido la capacidad de seleccionar el router y el internet adecuados, así como configurarlos. Además no hubieramos sabido como poder conectar los smartphones a la red. Por otro lado, en las laptops aparecía  varias veces la misma red, lo cual nos hizo estancarnos en solucionar este error.
 
 Como cierre de este informe de laboratorio, consideramos que esta práctica resultó exitosa, en la medida que fuimos capaces de crear una red para el hogar de Carlos Ronaldo y que esta funcionara de manera adecuada y sin componentes sobrantes o que pudieran desperdiciar recursos. Esta red local le permite a Carlos y su familia conectar sus dispositivos móviles y computadoras de escritorio conectarse a la red global para comunicarse, trabajar, estudiar y demás actividades.
