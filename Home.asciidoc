@@ -44,11 +44,14 @@ Una de las partes mas importantes consiste en la configuracion de los dispositiv
 
 -Router:
 Acceder al apartado GUI, luego de Settup y habilitar el DHCP, seguidamente cambiar el "Static DNS 1".
+
 -Nube de Internet:
 Acceder a la vista fisica e incluir los modulos 1CX (coleccion cable modem) y 1CFE (coleccion cable ethernet), seguidamente en el apartado de configuracion acceder a Interface - Ethernet6 y seleccionar "Cable" como proveedor. Finalmente, en Connections - Cable seleccionar Coaxial7 y Ethernet6 y agregar.
+
 -Servidor:
 En "Services" Activar el DHCP, asignarle nombre y configurar IP y SubnetMask y añadir. En DNS escribir el nombre (cisco.com) y la direccion y añadir.
 Finalmente, en Config - Settings configurar puerta de enlace y DNS, y en FastEthernet0 configurar IP y SubnetMask.
+
 
 Seguidamente se configuraron los demas dispositivos, los cuales consistieron en otra serie de pasos mucho mas simple y rapida que la anterior.
 
