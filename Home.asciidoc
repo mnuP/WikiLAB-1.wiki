@@ -1,4 +1,8 @@
+
 # Lab - #1
+
+***
+
 El reto que se nos dispuso fue el: ¿Cómo permitir que Carlos Ronaldo y sus familiares puedan navegar por la página Web cisco.com, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos? Una vez identificado el problema, nos dispusimos a identificar los factores y partes claves que deberíamos tener en cuenta para completar el reto de la mejor manera posible. Tales como: Los elementos de red, tipos de red, topologías, arquitectura, servicios, modelos y protocolos.
 
 Una vez analizado el reto e identificado los componentes claves para el desarrollo del mismo. Nos dispusimos a utilizar la herramienta Cisco Packet Tracer para realizar un prototipo/diseño del reto. Los elementos de red que utilizamos estan clasificados en dos grandes grupos. Los dispositivos finales o comúnmente conocidos como hosts y los intermediarios. Siendo los hosts los dispositivos que comúnmente son la fuente o el destino de algún mensaje trasmitido a través del internet. Una de las principales características de los Hosts es que son identificados por medio de una dirección, esta siendo la famosa IP. Por otra parte, los dispositivos intermediarios son aquellos que permiten la comunicación y el traspaso de información entre los servidores e internet o incluso entre los mismos hosts. Teniendo claro lo anteriormente mencionado, ya podemos mencionar los elementos de red que utilizamos. Los dispositivos finales o hosts utilizados fueron: Un servidor, una nube representando el internet, un router y un módem, una PC, 3 laptops y 2 celulares.
