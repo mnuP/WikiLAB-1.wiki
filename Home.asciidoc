@@ -61,14 +61,14 @@ Finalmente, para configurar el SmartPhone basta con entrar en "Config" Interface
 
 #  Modelo y Protocolos
 
-El modelo utilizado corresponde al modelo OSI con 7 distintas capas. Al analizar el modelo tambien obtenemos informacion muy valiosa sobre los protocolos que estan presentes en las distintas capas. Para ello utilizamos la herramienta "Simulation" de Packet Tracer (Imagen 3).
+El modelo utilizado corresponde al modelo OSI con 7 distintas capas. Al analizar el modelo tambien obtenemos informacion muy valiosa sobre los protocolos que estan presentes en las distintas capas. Para ello utilizamos la herramienta "Simulation" de Packet Tracer (Imagen 3) visualizando al Smartphone1.
 
 
 image::https://github.com/mnuP/WikiLAB-1/blob/main/kabb3vdd.png[Image 3vdd]
 
 Imagen 3 - "Simulation" en Packet Tracer.
 
-
+A partir de esto podemos evidenciar lo que sucede en cada capa del modelo, empezando por la primera capa que nos habla sobre los puertos 3G/4G. Luego en la segunda capa explica que el dispositivo encapsula el PDU en un marco ethernet, ademas de que el ARP establece el destino del marco direccion MAC a la direccion MAC de broadcast. En la tercera capa se nos habla sobre el encabezado IP. Seguidamente en la cuarta capa identificamos como el dispositivo encapsula el PDU en un segmento UDP. Y finalmente en la septima capa (se omiten 6 y 5) nos hablan sobre el DHCP, el cual fue descrito en el apartado de Tipos de Red.
 
 #  Desafios Encontrados
 
