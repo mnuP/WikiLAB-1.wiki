@@ -2,8 +2,11 @@
 # Lab - #1
 
 ***
+# Introduccion
 
 El reto que se nos dispuso fue el: ¿Cómo permitir que Carlos Ronaldo y sus familiares puedan navegar por la página Web cisco.com, desde su casa, desde sus computadores personales y teléfonos celulares, utilizando una red y comunicación de datos? Una vez identificado el problema, nos dispusimos a identificar los factores y partes claves que deberíamos tener en cuenta para completar el reto de la mejor manera posible. Tales como: Los elementos de red, tipos de red, topologías, arquitectura, servicios, modelos y protocolos. 
+
+
 
 # Dispositivos Usados (Terminales e Intermedios)
 
