@@ -64,6 +64,7 @@ Finalmente, para configurar el SmartPhone basta con entrar en "Config" Interface
 El modelo utilizado corresponde al modelo OSI con 7 distintas capas. Al analizar el modelo tambien obtenemos informacion muy valiosa sobre los protocolos que estan presentes en las distintas capas. Para ello utilizamos la herramienta "Simulation" de Packet Tracer (Imagen 3).
 
 
+image::https://github.com/mnuP/WikiLAB-1/blob/main/kabb3vdd.png[Image 3vdd]
 
 Imagen 3 - "Simulation" en Packet Tracer.
 
