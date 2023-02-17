@@ -7,12 +7,14 @@ El reto que se nos dispuso fue el: ¿Cómo permitir que Carlos Ronaldo y sus fam
 
 # Dispositivos Usados (Terminales e Intermedios)
 
+
 Una vez analizado el reto e identificado los componentes claves para el desarrollo del mismo. El equipo se dispuso a utilizar la herramienta Cisco Packet Tracer para realizar y probar la solucion del reto. Los elementos de red que se utilizaron estan clasificados en dos grandes grupos. Los dispositivos finales o comúnmente conocidos como hosts y los intermediarios. Siendo los hosts los dispositivos que comúnmente son la fuente o el destino de algún mensaje trasmitido a través del internet. Una de las principales características de los Hosts es que son identificados por medio de una dirección, esta siendo la famosa IP. Por otra parte, los dispositivos intermediarios son aquellos que permiten la comunicación y el traspaso de información entre los servidores e internet o incluso entre los mismos hosts. Teniendo claro lo anteriormente mencionado, ya se pueden mencionar los elementos de red que fueron utilizados. Los dispositivos finales o hosts utilizados fueron: Una nube representando el internet, un router y un Cable módem (Se encuentran encerrados en un circulo rojo en la Imagen 1). Los dispositivos finales fueron una PC, 3 laptops, 2 celulares y un servidor (el cual aloja Cisco.com).
 
 
 image::https://github.com/mnuP/WikiLAB-1/blob/main/kabb.png[Image1]
 
 Imagen 1 - Dispositivos terminales e intermedios.
+***
  
 
 
