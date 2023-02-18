@@ -55,7 +55,7 @@ En "Services" Activar el DHCP, asignarle nombre y configurar IP y SubnetMask y a
 Finalmente, en Config - Settings configurar puerta de enlace y DNS, y en FastEthernet0 configurar IP y SubnetMask.
 
 
-Finalmente, la configuracion realizada para realizar la conexion de los demas dispositivos terminales consiste de una serie de pasos mucho mas simple y rapida. Estos pasos son explicados con profundidad en la seccion 
+Finalmente, la configuracion realizada para realizar la conexion de los demas dispositivos terminales consiste de una serie de pasos mucho mas simple y rapida. Estos pasos son explicados con profundidad en la seccion "Tipos de Red / Conexiones".
 
 
 #  Modelo y Protocolos
